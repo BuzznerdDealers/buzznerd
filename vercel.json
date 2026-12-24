@@ -85,6 +85,21 @@
       "source": "/the-connection-between-ergonomics-productivity-and-safety-in-trucking{/}?",
       "destination": "/blog/the-connection-between-ergonomics-productivity-and-safety-in-trucking",
       "statusCode": 301
+    },
+    {
+      "source": "/arcadium-integration-for-dealership{/}?",
+      "destination": "/blog/arcadium-integration-for-dealership",
+      "statusCode": 301
+    },
+    {
+      "source": "/buzznerd-karmak-announce-first-integrated-e-commerce-with-karmak{/}?",
+      "destination": "/blog/buzznerd-karmak-announce-first-integrated-e-commerce-with-karmak",
+      "statusCode": 301
+    },
+    {
+      "source": "/solutions/increase-lead-conversion{/}?",
+      "destination": "/solutions",
+      "statusCode": 301
     }
   ]
 }
