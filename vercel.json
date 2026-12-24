@@ -65,6 +65,26 @@
       "source": "/jerry-van-galder-owner-of-buzznerd-to-speak-about-ai-powered-e-commerce-at-hda-truck-pride-annual-meeting{/}?",
       "destination": "/blog/jerry-van-galder-to-speak-at-cvsns-the-seminar-on-ai-applications",
       "statusCode": 301
+    },
+    {
+      "source": "/ever-heard-of-freediving-our-ceo-and-team-usa-needs-your-support{/}?",
+      "destination": "/blog/ever-heard-of-freediving-our-ceo-and-team-usa-needs-your-support",
+      "statusCode": 301
+    },
+    {
+      "source": "/watermarks-on-your-inventory-images-we-can-help{/}?",
+      "destination": "/blog/watermarks-on-your-inventory-images-we-can-help",
+      "statusCode": 301
+    },
+    {
+      "source": "/commercial-dealership-website-modernization{/}?",
+      "destination": "/blog/modernizing-an-outdated-commercial-truck-dealer-website-what-changes-and-why",
+      "statusCode": 301
+    },
+    {
+      "source": "/the-connection-between-ergonomics-productivity-and-safety-in-trucking{/}?",
+      "destination": "/blog/the-connection-between-ergonomics-productivity-and-safety-in-trucking",
+      "statusCode": 301
     }
   ]
 }
