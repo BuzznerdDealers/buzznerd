@@ -55,6 +55,16 @@
       "source": "/selling-truck-and-equipment-parts-online-a-dealers-getting-started-guide{/}?",
       "destination": "/blog/selling-truck-and-equipment-parts-online-a-dealers-getting-started-guide",
       "statusCode": 301
+    },
+    {
+      "source": "/how-commercial-truck-buyers-actually-search-its-not-like-car-buyers{/}?",
+      "destination": "/blog/how-commercial-truck-buyers-actually-search-its-not-like-car-buyers",
+      "statusCode": 301
+    },
+    {
+      "source": "/jerry-van-galder-owner-of-buzznerd-to-speak-about-ai-powered-e-commerce-at-hda-truck-pride-annual-meeting{/}?",
+      "destination": "/blog/jerry-van-galder-to-speak-at-cvsns-the-seminar-on-ai-applications",
+      "statusCode": 301
     }
   ]
 }
