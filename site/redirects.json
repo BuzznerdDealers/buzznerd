@@ -1,7 +1,7 @@
 {
   "version": 1,
   "managedBy": "admin",
-  "useWildcards": false,
+  "useWildcards": true,
   "redirects": [
     {
       "from": "/blog/format-the-blog-below-exactly",
