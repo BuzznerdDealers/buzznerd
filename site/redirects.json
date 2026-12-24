@@ -8,6 +8,11 @@
       "to": "/blog/2027-truck-transition-engine-costs-buyer-behavio",
       "statusCode": 301,
       "note": "Page moved to /blog/2027-truck-transition-engine-costs-buyer-behavio"
+    },
+    {
+      "from": "/selling-truck-and-equipment-parts-online-a-dealers-getting-started-guide",
+      "to": "/blog/selling-truck-and-equipment-parts-online-a-dealers-getting-started-guide",
+      "statusCode": 301
     }
   ]
 }
