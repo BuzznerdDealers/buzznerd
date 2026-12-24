@@ -319,6 +319,11 @@
               "a": " Make the model year and emissions certification obvious, name the engine platform, and state warranty coverage. Buyers now sort inventory by regulatory era — and a quarter use AI to research it — so clear compliance details get found first."
             }
           ]
+        },
+        "snapshots": {
+          "faq-list": {
+            "items": []
+          }
         }
       },
       "children": []
